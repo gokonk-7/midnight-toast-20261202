@@ -10,11 +10,11 @@
 - Submission ID: (fill at submit)
 - Claim code: (fill at submit)
 
-## Entry text (404 characters)
+## Entry text (482 characters)
 
 Midnight Satay Toast
 
-Toast 1 thick slice of white bread until golden at the edges. Spread on 2 tbsp crunchy peanut butter, edge to edge. Drizzle 1 tsp soy sauce, then 1 tsp honey, and let them melt into the peanut butter. Scatter a pinch of chilli flakes over the top. Salty, sweet, a slow burn — a satay skewer rebuilt on toast in five minutes, no pan, no fuss. Eat it warm, standing up, over the sink.
+Toast 1 thick slice of white bread until golden at the edges. Spread on 2 tbsp crunchy peanut butter, edge to edge, while the toast is still hot. Drizzle 1 tsp soy sauce, then 1 tsp honey, and let them pool and sink into the peanut butter. Scatter a pinch of chilli flakes over the top, so every bite ends with a little heat. Salty, sweet, a slow burn — a satay skewer rebuilt on toast in five minutes, no pan, no fuss. Eat it warm, standing up, over the sink.
 
 ## Recipe
 
